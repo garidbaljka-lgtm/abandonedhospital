@@ -1,5 +1,5 @@
 {
-  "name": "Abandoned Hospital",
+  "manifest.json": "Abandoned Hospital",
   "short_name": "Hospital",
   "start_url": "./",
   "scope": "./",
